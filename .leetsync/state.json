@@ -1,0 +1,23 @@
+{
+  "v": 1,
+  "updatedAt": 1798042621695,
+  "devices": {
+    "bb0cb77a-668c-40d1-bd64-f281707745ad": {
+      "lastSeen": 1798042620869
+    }
+  },
+  "problems": {},
+  "achievements": {},
+  "sheets": {},
+  "days": [],
+  "bests": {
+    "longestStreak": 0,
+    "pushes": 0
+  },
+  "identity": {
+    "installId": "d67a933c-4a6d-44a7-9cbf-209bc7ae0e95",
+    "at": 1797964547697,
+    "name": null,
+    "nameAt": 0
+  }
+}
