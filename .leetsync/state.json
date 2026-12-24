@@ -1,16 +1,16 @@
 {
   "v": 1,
-  "updatedAt": 1798136871093,
+  "updatedAt": 1798137294555,
   "devices": {
     "bb0cb77a-668c-40d1-bd64-f281707745ad": {
-      "lastSeen": 1798136868485
+      "lastSeen": 1798137294554
     }
   },
   "problems": {
     "49": {
-      "attempts": 1,
-      "bestMemory": "23.9 MB (Beats 27%)",
-      "bestRuntime": "18 ms (Beats 27%)",
+      "attempts": 2,
+      "bestMemory": "23.9 MB (Beats 21%)",
+      "bestRuntime": "17 ms (Beats 34%)",
       "date": "2026-12-24",
       "difficulty": "Medium",
       "firstSolvedOn": "2026-12-24",
@@ -18,7 +18,7 @@
       "language": "Python",
       "number": 49,
       "slug": "group-anagrams",
-      "solutionCount": 1,
+      "solutionCount": 2,
       "tags": [
         "Array",
         "Hash Table",
@@ -26,7 +26,7 @@
         "Sorting"
       ],
       "title": "Group Anagrams",
-      "at": 1798136868485
+      "at": 1798137294554
     },
     "219": {
       "attempts": 1,
@@ -46,7 +46,7 @@
         "Sliding Window"
       ],
       "title": "Contains Duplicate II",
-      "at": 1798136868485
+      "at": 1798137294554
     },
     "1929": {
       "attempts": 1,
@@ -65,7 +65,7 @@
         "Simulation"
       ],
       "title": "Concatenation of Array",
-      "at": 1798136868485
+      "at": 1798137294554
     }
   },
   "achievements": {
@@ -79,7 +79,7 @@
   ],
   "bests": {
     "longestStreak": 2,
-    "pushes": 3
+    "pushes": 4
   },
   "identity": {
     "installId": "d67a933c-4a6d-44a7-9cbf-209bc7ae0e95",
