@@ -1,9 +1,9 @@
 {
   "v": 1,
-  "updatedAt": 1798121868984,
+  "updatedAt": 1798122168995,
   "devices": {
     "bb0cb77a-668c-40d1-bd64-f281707745ad": {
-      "lastSeen": 1798121868480
+      "lastSeen": 1798122168477
     }
   },
   "problems": {
@@ -25,7 +25,7 @@
         "Sliding Window"
       ],
       "title": "Contains Duplicate II",
-      "at": 1798121868480
+      "at": 1798122168477
     },
     "1929": {
       "attempts": 1,
@@ -44,7 +44,7 @@
         "Simulation"
       ],
       "title": "Concatenation of Array",
-      "at": 1798121868480
+      "at": 1798122168477
     }
   },
   "achievements": {
