@@ -1,9 +1,9 @@
 {
   "v": 1,
-  "updatedAt": 1798137294555,
+  "updatedAt": 1798306992559,
   "devices": {
     "bb0cb77a-668c-40d1-bd64-f281707745ad": {
-      "lastSeen": 1798137294554
+      "lastSeen": 1798306992559
     }
   },
   "problems": {
@@ -26,7 +26,7 @@
         "Sorting"
       ],
       "title": "Group Anagrams",
-      "at": 1798137294554
+      "at": 1798306992559
     },
     "219": {
       "attempts": 1,
@@ -46,26 +46,26 @@
         "Sliding Window"
       ],
       "title": "Contains Duplicate II",
-      "at": 1798137294554
+      "at": 1798306992559
     },
     "1929": {
-      "attempts": 1,
-      "bestMemory": "19.4 MB (Beats 12%)",
+      "attempts": 2,
+      "bestMemory": "19.2 MB (Beats 69%)",
       "bestRuntime": "1 ms (Beats 33%)",
-      "date": "2026-12-23",
+      "date": "2026-12-26",
       "difficulty": "Easy",
-      "firstSolvedOn": "2026-12-23",
+      "firstSolvedOn": "2026-12-26",
       "folderName": "1929-Concatenation-of-Array",
       "language": "Python",
       "number": 1929,
       "slug": "concatenation-of-array",
-      "solutionCount": 1,
+      "solutionCount": 2,
       "tags": [
         "Array",
         "Simulation"
       ],
       "title": "Concatenation of Array",
-      "at": 1798137294554
+      "at": 1798306992559
     }
   },
   "achievements": {
@@ -75,11 +75,12 @@
   "sheets": {},
   "days": [
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-26"
   ],
   "bests": {
     "longestStreak": 2,
-    "pushes": 4
+    "pushes": 5
   },
   "identity": {
     "installId": "d67a933c-4a6d-44a7-9cbf-209bc7ae0e95",

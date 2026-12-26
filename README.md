@@ -31,7 +31,7 @@
 |:---:|:--------|:----------:|:--------:|:----:|
 | 49 | [Group Anagrams](problems/0049-Group-Anagrams) | 🟧 Medium | `Python` | 2026-12-24 |
 | 219 | [Contains Duplicate II](problems/0219-Contains-Duplicate-II) | 🟩 Easy | `Python` | 2026-12-23 |
-| 1929 | [Concatenation of Array](problems/1929-Concatenation-of-Array) | 🟩 Easy | `Python` | 2026-12-23 |
+| 1929 | [Concatenation of Array](problems/1929-Concatenation-of-Array) | 🟩 Easy | `Python` | 2026-12-26 |
 
 ---
 
